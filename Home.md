@@ -1,4 +1,4 @@
 # C++ Temeller
 
-## Küçük Projeden Büyük Projeye Proje Yönetimi
-[[Sayfa|(Proje Yönetimi)]]
+## 
+[[Küçük Projeden Büyük Projeye Proje Yönetimi|Proje Yönetimi]]
