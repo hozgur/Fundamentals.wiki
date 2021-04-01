@@ -36,4 +36,28 @@ Boş bir dizin yarattıktan sonra dosya gezgininde sağ klik ile 'VSCode ile aç
 
 > Dikkat ! CMakeLists.txt dosyasının ismindeki karakterlerin büyük ve küçüklüğüne dikkat edin!
 
+Ardından bu dosyaya şu temel üç satırı ekliyoruz.
 
+```
+cmake_minimum_required(VERSION 3.0)
+
+project(Test1)
+
+add_executable(Test1 main.cpp)
+```
+
+cmake_minimum_required(VERSION 3.0) adı üstünde bu dosyanın derlenmesi için gerekli minimum cmake  sürümünü belirtir.
+
+project(Test1) derlenecek sonuç projemizin adını belirler.
+
+add_executable(Test1 main.cpp) projemizin bir uygulama olduğunu ve kaynak dosyalarını belirtir.
+
+Kaynak dosyası olarak main.cpp adında bir dosyayı CMakeLists.txt ile aynı yere yaratırız ve içine aşağıdaki örnek kodu koyarız.
+
+```
+#include <iostream>
+int main()
+{     
+    std::cout << "Hello World!\n";
+}
+```
